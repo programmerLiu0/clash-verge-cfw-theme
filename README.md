@@ -5,7 +5,7 @@
 [下载主题包](https://github.com/programmerLiu0/clash-verge-cfw-theme/releases/latest/download/VergeStyle-Windows.zip) · [仅查看 CSS](Verge.css) · [安装脚本源码](Install.ps1)
 
 <p align="center">
-  <a href="settings.jpg"><img src="settings.jpg" width="680" alt="Clash Verge Rev 2.6.0 实机截图，左侧为导航，右侧为常用设置"></a>
+  <a href="settings.png"><img src="settings.png" width="680" alt="Clash Verge Rev 2.6.0 实机截图，左侧为导航，右侧为常用设置"></a>
 </p>
 
 <details>
@@ -13,7 +13,7 @@
 
 全局、规则和直连模式可在顶部切换。截图中的节点名已替换为示例名，节点数量和分组取决于你的配置。
 
-![全局模式下的节点选择和右侧工具栏](proxy.jpg)
+![规则模式下的节点选择和右侧工具栏](proxy.png)
 
 </details>
 
