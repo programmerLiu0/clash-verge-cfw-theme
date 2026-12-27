@@ -1,0 +1,282 @@
+/* Clash Verge 2.6 | CFW light */
+.layout {--ink:#202833;--muted:#667585;--line:#e3e5e7;--rail:#f5f5f5;--tile:#f4f4f5;--on:#39bb89;--paper:white;--active:#494949;--background-color:#fff}
+.layout .layout-content__left {flex:0 0 clamp(142px,19vw,178px);width:auto;background:var(--rail);border:0;padding:0}
+.layout .the-traffic {order:-1;flex:0 0 auto;padding:12px 0;border-bottom:1px solid var(--line)}
+.layout .the-traffic>div {padding:0 16%}
+.the-traffic [title] {height:24px;font-variant-numeric:tabular-nums}
+.the-traffic [title] :is(svg,span) {color:var(--ink);font-size:13px}
+.the-traffic [title] span:last-child {font-size:11px}
+.layout .the-logo {order:2;flex:0 0 70px;padding:0 17%;border-top:1px solid var(--line);opacity:.82}
+.layout .the-logo>div {width:100%;height:20px!important;align-items:center}
+.layout .the-logo svg:first-child {max-width:26px;max-height:26px;margin-top:0!important}
+.layout .the-menu {padding:0;flex:1;min-height:0}
+.the-menu .MuiListItem-root {padding:0}
+.the-menu .MuiListItemButton-root {margin:0;border-radius:0;height:clamp(38px,calc((100vh - 154px)/8),58px);padding:0}
+.the-menu .MuiListItemText-primary {font-size:16px!important;font-weight:400!important;letter-spacing:0;color:var(--muted)!important}
+.the-menu .MuiListItemButton-root.Mui-selected {background:var(--paper)!important}
+.the-menu .Mui-selected .MuiListItemText-primary {color:#111!important;font-weight:500!important}
+.layout-content__right {min-width:0}
+.layout .base-page>header {background:var(--paper);border-color:var(--line);flex-basis:65px;padding:0 5%}
+.base-page>header>.MuiTypography-root {font-size:18px;font-weight:500;color:var(--ink)}
+.base-container>section {background-color:var(--paper)!important}
+.layout .MuiButton-root {border-radius:3px;box-shadow:none;text-transform:none}
+.layout .MuiButton-contained:not(.Mui-disabled,.MuiButton-colorError,.MuiButton-colorWarning) {background:var(--blue);color:white}
+.layout .MuiButton-contained:hover:not(.Mui-disabled) {background:#0868d4}
+.layout .MuiOutlinedInput-root {border-radius:3px}
+.layout .MuiSwitch-root .MuiSwitch-switchBase:not(.Mui-disabled) {color:#d54b49}
+.layout .MuiSwitch-root .MuiSwitch-switchBase.Mui-checked {color:var(--on)}
+.layout .MuiSwitch-thumb {box-shadow:none;scale:.78}
+.layout .MuiSwitch-track {background:#b6afaf;opacity:.65}
+.layout .MuiSwitch-switchBase.Mui-checked+.MuiSwitch-track {background:#a2deca;opacity:.8}
+/* Home */
+.base-content>.MuiGrid-container:has(.MuiSwitch-root) {margin:0 auto;width:89%;max-width:740px;gap:0;flex-direction:column;flex-wrap:nowrap}
+.base-content>.MuiGrid-container:has(.MuiSwitch-root)>.MuiGrid-root {width:100%;padding:10px 0;border-bottom:1px solid var(--line)}
+.base-content>.MuiGrid-container>.MuiGrid-root:has(.MuiSwitch-root) {order:-2}
+.base-content>.MuiGrid-container>.MuiGrid-root:has(.MuiStack-root>.MuiPaper-root:nth-child(3)) {order:-1}
+.base-content>.MuiGrid-container>.MuiGrid-root>.MuiBox-root {border-radius:0;background:transparent}
+.base-content>.MuiGrid-container>.MuiGrid-root>.MuiBox-root>div:first-child {padding:0;min-height:34px;border:0}
+.base-content>.MuiGrid-container>.MuiGrid-root>.MuiBox-root>div:first-child>div:first-child>div:first-child {display:none}
+.base-content>.MuiGrid-container>.MuiGrid-root>.MuiBox-root>div:first-child .MuiTypography-h6 {font-size:16px;font-weight:500;color:var(--ink)}
+.base-content>.MuiGrid-container>.MuiGrid-root>.MuiBox-root>div:nth-child(2) {padding:4px 0;min-height:0}
+.MuiGrid-root .MuiStack-root:has(>.MuiPaper-root) {gap:10px;padding:0}
+.MuiGrid-root .MuiStack-root>.MuiPaper-root {max-width:none;margin:0;box-shadow:0 1px 6px #0002;border:1px solid #ebebeb;border-radius:4px;padding:7px;background:#fff;color:#5b6370;transform:none}
+.MuiGrid-root .MuiStack-root>.MuiPaper-elevation2 {background:var(--active);color:#fff;border-color:var(--active)}
+.MuiGrid-root .MuiStack-root>.MuiPaper-root:hover {box-shadow:0 1px 6px #0002}
+.MuiGrid-root .MuiStack-root>.MuiPaper-root:after {display:none}
+.MuiGrid-root .MuiStack-root>.MuiPaper-root .MuiTypography-root {font-weight:400}
+.MuiGrid-root .MuiStack-root>.MuiPaper-root>svg {order:1;font-size:16px}
+.MuiGrid-root .MuiStack-root:has(>.MuiPaper-root:nth-child(3))>.MuiPaper-root:nth-child(2) {order:-1}
+.MuiGrid-root .MuiStack-root:has(>.MuiPaper-root)+div {margin:5px 0 0}
+.MuiGrid-root .MuiStack-root:has(>.MuiPaper-root)+div>.MuiTypography-root {background:none;border:0;padding:0;color:var(--muted);font-size:12px}
+.MuiGrid-root .MuiStack-root:has(>.MuiPaper-root)+div+div {padding:0;background:none}
+.MuiGrid-root .MuiBox-root:has(>.MuiSwitch-root) {padding:0 10px 0 0;background:none}
+.MuiGrid-root .MuiBox-root:has(>.MuiSwitch-root)>div>svg:first-child {display:none}
+.MuiGrid-root .MuiChip-root {height:18px;font-size:11px;border-radius:3px}
+.MuiGrid-root div:has(>div>.MuiTypography-body1[title]):has(+div [role=combobox]) {background:none;border:0;margin-bottom:6px;padding:3px 0}
+.MuiGrid-root div:has(>.MuiTypography-body1[title]) {display:flex;gap:10px;align-items:center}
+.MuiGrid-root [role=combobox] {height:34px}
+.MuiGrid-root [role=combobox]+fieldset {border:0;border-bottom:1px dashed #c9cfd4;border-radius:0}
+.MuiGrid-root [role=combobox]:hover {background:var(--tile)}
+/* Proxy mode */
+.base-page>header:has(.MuiButtonGroup-root) .MuiButtonGroup-root {gap:12px;box-shadow:none}
+.base-page>header .MuiButtonGroup-root>.MuiButton-root {border:0;border-radius:4px;font-size:15px;font-weight:400;padding:5px 0;width:clamp(56px,10vw,125px);color:#666;background:white;box-shadow:0 1px 7px #0002;margin:0}
+.base-page>header .MuiButtonGroup-root>.MuiButton-root:nth-child(2) {order:-1}
+.base-page>header .MuiButtonGroup-root>.MuiButton-contained {background:var(--active)!important;color:white}
+.base-page>header .MuiButtonGroup-root>.MuiButton-root:hover {box-shadow:0 1px 7px #0004}
+.base-page>header .MuiButton-outlined:not(.MuiButtonGroup-grouped) {color:var(--muted);border-color:var(--line)}
+/* Nodes and profiles */
+.base-content .MuiListItemButton-root:has(>.MuiBox-root[title],.MuiListItemText-root[title]),.base-content div.MuiBox-root[aria-selected]:has(h2) {margin-left:0;width:100%;border:0;border-left:4px solid #dedede;border-radius:3px;background:var(--tile);box-shadow:none;padding-inline:10px}
+.base-content .MuiListItemButton-root.Mui-selected:has(>.MuiBox-root[title],.MuiListItemText-root[title]),.base-content div.MuiBox-root[aria-selected=true]:has(h2) {border-left-color:var(--on)}
+.base-content .MuiListItemButton-root:has(>.MuiBox-root[title],.MuiListItemText-root[title]):hover,.base-content div.MuiBox-root[aria-selected]:has(h2):hover {background:#eaecee}
+.base-content .MuiListItemText-root[title] .MuiListItemText-secondary {line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.base-content .MuiListItemText-root[title] .MuiListItemText-secondary>div:first-child {display:block;font-size:14px;overflow:hidden;text-overflow:ellipsis}
+.base-content .MuiListItemText-root[title] .MuiListItemText-secondary>span {color:#73787e;border-color:#cdd1d5;font-size:10px}
+.base-content div.MuiBox-root[aria-selected] h2 {color:var(--ink);font-size:15px;font-weight:400}
+.base-content div.MuiBox-root:has(>div>div[aria-selected] h2) {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.base-content .MuiStack-root:has(.MuiTextField-root) .MuiButton-root {height:34px}
+@media(max-width:620px){.base-content div.MuiBox-root:has(>div>div[aria-selected] h2){grid-template-columns:1fr}.base-page>header:has(.MuiButtonGroup-root){padding:0 8px}.base-page>header .MuiButtonGroup-root{gap:3px!important}}
+/* Home controls */
+.base-content>.MuiGrid-container:has(.MuiSwitch-root) {width:86%}
+.base-content>.MuiGrid-container>.MuiGrid-root:has(.MuiStack-root>.MuiPaper-root)>.MuiBox-root>div:first-child {display:none}
+.base-content>.MuiGrid-container>.MuiGrid-root:has(.MuiStack-root>.MuiPaper-root) {padding:12px 0}
+.MuiGrid-root .MuiStack-root:has(>.MuiPaper-root) {gap:16px}
+.MuiGrid-root .MuiStack-root>.MuiPaper-root {flex:1;max-width:155px;padding:8px 5px}
+.MuiGrid-root .MuiStack-root>.MuiPaper-root .MuiTypography-root {font-size:15px}
+.MuiGrid-root .MuiStack-root:has(>.MuiPaper-root)+div {margin:10px 0 0}
+.MuiGrid-root .MuiStack-root:has(>.MuiPaper-root)+div+div {margin-top:6px}
+.MuiGrid-root .MuiBox-root:has(>.MuiSwitch-root) {padding-right:5px}
+.MuiGrid-root .MuiStack-root>.MuiPaper-root>div:last-child {background:#39bb89}
+.MuiGrid-root div:has(>div>.MuiTypography-body1[title]):has(+div [role=combobox]) {padding:7px 0;margin-bottom:10px}
+.MuiGrid-root div:has(>[role=combobox]+fieldset) {display:flex;align-items:center}
+.MuiGrid-root [role=combobox] {width:calc(100% - 90px);margin-left:auto;border-bottom:1px dashed #d8dade;border-radius:0;padding:0;text-align:right}
+.MuiGrid-root [role=combobox]>div>div {justify-content:flex-end}
+.MuiGrid-root [role=combobox]+fieldset {inset:0 auto 0 0;width:85px;border:0!important;padding:0;display:flex;align-items:center}
+.MuiGrid-root [role=combobox]+fieldset legend {position:absolute;inset:0 auto 0 0;line-height:34px;font-size:15px;color:var(--ink);padding:0}
+.MuiGrid-root [role=combobox]:focus-visible {outline:2px solid #007aff}
+.base-page>header .MuiButtonGroup-root>.MuiButton-root {width:clamp(60px,11vw,130px);box-shadow:0 1px 8px #0002!important}
+.base-page>header:has(.MuiButtonGroup-root) {padding-inline:3%}
+.base-content .MuiBox-root:has(>.MuiListItemButton-root>.MuiBox-root[title]) {gap:12px;padding-inline:4%}
+.base-content .MuiListItemButton-root>.MuiBox-root[title] span {color:#707780;border-color:#d1d4d8}
+.base-content .MuiListItemButton-root>.MuiBox-root[title]+div {color:#439d80}
+.base-content .MuiListItemButton-root>.MuiBox-root[title] span:first-child {border:0;padding-left:0;font-size:12px}
+.base-content:has(>div>div>div>div[aria-selected] h2) {width:95%!important;margin:auto}
+.base-content div.MuiBox-root[aria-selected]:has(h2) {padding-block:5px}
+.base-content div.MuiBox-root[aria-selected]:has(h2)>div:not(:first-child) {height:20px;font-size:12px}
+.base-content div.MuiBox-root[aria-selected]:has(h2)>div:not(:first-child) .MuiTypography-root {font-size:12px}
+.base-content div.MuiBox-root[aria-selected] h2 {line-height:23px}
+.base-content div.MuiBox-root[aria-selected] h2:not(:hover) {font-weight:400}
+.base-content div.MuiBox-root[aria-selected] .MuiLinearProgress-root {height:3px}
+.base-content div.MuiBox-root[aria-selected] .MuiLinearProgress-bar {background:#42b48e}
+.base-content:has(div[aria-selected] h2) .MuiGrid-container h2 {font-size:15px;color:#65707b;font-weight:400}
+.base-content:has(div[aria-selected] h2) .MuiStack-root:has(.MuiTextField-root) {padding:12px 0;margin-bottom:6px}
+.base-content:has(div[aria-selected] h2) .MuiStack-root:has(.MuiTextField-root)+div {height:calc(100% - 68px)}
+
+/* Settings as the startup control panel */
+.base-content>.MuiGrid-container:has([data-setting-target]) {width:90%;max-width:770px}
+.base-content>.MuiGrid-container>.MuiGrid-root:has([data-setting-target]) {padding:0;border:0}
+.base-content .MuiGrid-root:has([data-setting-target])>.MuiBox-root {margin:0}
+.base-content .MuiList-root:has([data-setting-target]) {padding:0 0 8px}
+.base-content .MuiList-root:has([data-setting-target]) .MuiListSubheader-root {font-size:14px;line-height:32px;font-weight:500;color:#6a7885;border-bottom:1px solid var(--line);margin:4px 16px;padding:0}
+.base-content [data-setting-target].MuiListItem-root,.base-content [data-setting-target]>.MuiListItemButton-root {min-height:34px;padding-block:0}
+.base-content [data-setting-target] .MuiListItemText-root {margin:2px 0}
+.base-content [data-setting-target] .MuiListItemText-primary>.MuiBox-root,.base-content [data-setting-target] .MuiTypography-subtitle1 {font-size:15px;font-weight:400;color:var(--ink)}
+.base-content [data-setting-target^="settings.sections.system.toggles"] {padding-left:16px}
+.base-content [data-setting-target^="settings.sections.system.toggles"]>div {width:auto;padding:0}
+.base-content [data-setting-target^="settings.sections.system.toggles"]>div>div:has(>.MuiSwitch-root) {padding:0 16px 0 0}
+.base-content [data-setting-target] .MuiSwitch-root {zoom:.87}
+.base-content [data-setting-target] .MuiSelect-select {padding-block:4px;font-size:14px}
+.base-content [data-setting-target] .MuiOutlinedInput-notchedOutline {border:0;border-bottom:1px dashed #d3d6da;border-radius:0}
+.base-content [data-setting-target] .Mui-focused .MuiOutlinedInput-notchedOutline {border-color:#007aff}
+.base-content [data-setting-target] .MuiListItemButton-root>svg {color:#7c8996}
+.base-content [data-setting-target]:hover {background:#f7f8f9}
+
+.base-content [data-setting-target] .MuiInputBase-root:has(.MuiSelect-select) {min-width:clamp(155px,26vw,210px)}
+.base-content [data-setting-target] .MuiSelect-select.MuiInputBase-input {padding-left:0!important;padding-right:28px!important;text-align:right;text-indent:0!important;box-sizing:border-box;width:100%}
+.base-content [data-setting-target] input.MuiInputBase-input {text-align:right}
+/* Verge blue | proxy controls */
+.layout {--ink:#1e293b;--muted:#657488;--rail:#f5f7fa;--tile:#f5f7fa;--line:#e5eaf0;--active:#007aff;--on:#30b77b;--blue:#007aff}
+.the-menu .Mui-selected .MuiListItemText-primary {color:#0071ec!important;font-weight:500!important}
+.the-menu .MuiListItemButton-root.Mui-selected {box-shadow:inset 3px 0 var(--blue)}
+.the-menu .MuiListItemButton-root:hover:not(.Mui-selected) {background:#eaf0f7}
+.the-traffic [title]:first-child :is(svg,span:not(:last-child)) {color:#dc7446}
+.the-traffic [title]:nth-child(2) :is(svg,span:not(:last-child)) {color:#007aff}
+.layout .base-page>header:has(.MuiButtonGroup-root>.MuiButton-root) {padding-inline:4%;gap:10px}
+.base-page>header:has(.MuiButtonGroup-root>.MuiButton-root)>.MuiTypography-root {font-weight:600;font-size:17px;white-space:nowrap}
+.base-page>header:has(.MuiButtonGroup-root>.MuiButton-root)>.MuiBox-root {flex:1;justify-content:flex-end;gap:10px}
+.layout .base-page>header .MuiButtonGroup-root:has(>.MuiButton-root) {padding:3px;gap:2px;background:#edf2f8;box-shadow:none;border:0;border-radius:9px;margin:auto}
+.layout .base-page>header .MuiButtonGroup-root>.MuiButton-root {width:clamp(56px,10.7vw,105px);border-radius:7px;box-shadow:none!important;color:#54647a;font-size:14px;line-height:23px;background:transparent;padding:4px 0;margin:0}
+.layout .base-page>header .MuiButtonGroup-root>.MuiButton-outlined:hover {background:#dde8f5;color:var(--blue)}
+.layout .base-page>header .MuiButtonGroup-root>.MuiButton-contained {color:white;background:var(--blue)!important}
+.layout .base-page>header .MuiButtonGroup-root+.MuiButton-outlined {margin:0;font-size:12px;color:#65778f;border:1px solid var(--line);border-radius:6px;padding:4px 8px}
+.base-page:has(>header .MuiButtonGroup-root>.MuiButton-root) .base-content .MuiIconButton-root {color:#64748b;border-radius:6px;padding:5px}
+.base-page:has(>header .MuiButtonGroup-root>.MuiButton-root) .base-content .MuiIconButton-root:hover {color:var(--blue);background:#eaf3ff}
+.base-page:has(>header .MuiButtonGroup-root>.MuiButton-root) .base-content .MuiIconButton-root svg {font-size:17px}
+.base-page:has(>header .MuiButtonGroup-root>.MuiButton-root) .base-content>div>.MuiBox-root:has(>.MuiButton-text:only-child) {display:none}
+.base-content .MuiListItemButton-root:has([tabindex="-1"] .MuiListItemText-root) {padding-inline:calc(4% - 7px);color:var(--ink);box-shadow:none!important}
+.base-content .MuiListItemButton-root [tabindex="-1"]:has(>.MuiListItemText-root) {min-width:125px}
+.base-content .MuiListItemButton-root [tabindex="-1"] .MuiListItemText-primary>span {font-size:15px;font-weight:500;color:var(--ink)}
+.base-content .MuiListItemButton-root [tabindex="-1"] .MuiListItemText-secondary span>span:first-child {display:none}
+.base-content .MuiListItemButton-root [tabindex="-1"] .MuiListItemText-secondary span>span:last-child {color:#667c94;font-size:13px;margin:0}
+.base-content .MuiListItemButton-root [tabindex="-1"] .MuiTextField-root {min-width:70px;max-width:134px;margin-right:5px}
+.base-content .MuiListItemButton-root [tabindex="-1"] .MuiTextField-root input {font-size:12px;padding:6px 8px}
+.base-content .MuiListItemButton-root [tabindex="-1"] .MuiChip-root {border-radius:6px;background:#edf5ff;color:#0073ee;font-size:12px;height:20px}
+.base-content .MuiListItemButton-root [tabindex="-1"] div[style*="min-width: 50px"] {min-width:32px!important}
+.base-content .MuiBox-root:has(>.MuiListItemButton-root>.MuiBox-root[title]) {padding-inline:4%;gap:12px}
+.base-content .MuiListItemButton-root:has(>.MuiBox-root[title]) {background:#f5f7fa;border:1px solid #e9edf3;padding:0 12px;border-radius:8px;color:var(--ink);transition:background-color .12s,border-color .12s}
+.base-content .MuiListItemButton-root:has(>.MuiBox-root[title]):hover {background:#eff4fa;border-color:#dce5f0}
+.base-content .MuiListItemButton-root.Mui-selected:has(>.MuiBox-root[title]) {background:#eaf4ff;border:1px solid #cfe4ff;box-shadow:inset 3px 0 var(--blue)}
+.base-content .MuiListItemButton-root.Mui-selected:has(>.MuiBox-root[title]):hover {background:#e0efff}
+.base-content .MuiListItemButton-root>.MuiBox-root[title]>.MuiTypography-root {font-size:14px;font-weight:500;line-height:19px;color:var(--ink)}
+.base-content .MuiListItemButton-root.Mui-selected>.MuiBox-root[title]>.MuiTypography-root {color:#0669d4}
+.base-content .MuiListItemButton-root>.MuiBox-root[title] span {font-size:10px;background:#e6ebf1;border:0;border-radius:4px;padding:1px 4px;line-height:13px;color:#61738a}
+.base-content .MuiListItemButton-root.Mui-selected>.MuiBox-root[title] span {background:#d6eaff;color:#3069a7}
+.base-content .MuiListItemButton-root>.MuiBox-root[title] span:first-child {background:none;font-size:11px;padding-left:0;color:#687990}
+.base-content .MuiListItemButton-root>.MuiBox-root[title]+div {color:var(--blue)}
+.base-content .the-delay {font-variant-numeric:tabular-nums;font-weight:500;font-size:13px}
+.base-content .the-check {font-size:12px;color:#0873e4}
+.base-content .MuiListItemButton-root:focus-visible {outline:2px solid var(--blue);outline-offset:-2px}
+@media(max-width:660px){.layout .base-page>header:has(.MuiButtonGroup-root>.MuiButton-root){padding-inline:12px;gap:4px}.base-content .MuiListItemButton-root [tabindex="-1"]:has(>.MuiListItemText-root){min-width:92px}.base-content .MuiListItemButton-root [tabindex="-1"] .MuiIconButton-root {padding:3px}}
+/* Verge 2.6 · navigation */
+.layout {--ink:#1c2d43;--muted:#586c82;--rail:#f6f8fb;--blue:#0878ed;--line:#e6ebf2;--active:var(--blue)}
+.layout .the-logo {flex:0 0 68px;padding:0 10%;opacity:1;justify-content:center;align-items:center}
+.layout .the-logo>div {width:100%;height:25px!important;align-items:center;justify-content:center;gap:7px}
+.layout .the-logo>div:before {content:"";width:26px;height:26px;flex:none;background:center/contain no-repeat url("data:image/png;base64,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")}
+.layout .the-logo>div>svg:first-child {display:none}
+.layout .the-logo>div>svg:last-child {width:clamp(76px,11.6vw,102px);height:auto;fill:#22354b}
+.layout .the-menu .MuiListItemButton-root:not([aria-label]) {justify-content:center;gap:13px;color:var(--muted)}
+.layout .the-menu .MuiListItemButton-root:not([aria-label]) .MuiListItemIcon-root {min-width:0;margin:0;color:inherit}
+.layout .the-menu .MuiListItemIcon-root svg {font-size:19px}
+.layout .the-menu .MuiListItemButton-root:not([aria-label]) .MuiListItemText-root {flex:0 0 auto;margin:0}
+.layout .the-menu .MuiListItemText-primary {font-size:15px!important}
+.layout .the-menu .MuiListItemButton-root.Mui-selected {color:var(--blue);box-shadow:inset 3px 0 var(--blue);background:#e6f1ff!important}
+.layout .the-menu .Mui-selected .MuiListItemText-primary {color:var(--blue)!important}
+.layout .base-page>header:has(.MuiButtonGroup-root>.MuiButton-root) {padding-inline:4%}
+.layout .base-page>header:has(.MuiButtonGroup-root>.MuiButton-root)>.MuiTypography-root {font-size:17px;font-weight:500}
+.layout .base-page>header .MuiButtonGroup-root:has(>.MuiButton-root) {background:#f0f3f8;border-radius:9px}
+.layout .base-page>header .MuiButtonGroup-root>.MuiButton-root {width:clamp(54px,11vw,110px);font-size:15px}
+.layout .base-page>header .MuiButtonGroup-root+.MuiButton-outlined {border-color:#e2e8f0;color:#52677e;background:white}
+.layout .base-page>header .MuiButtonGroup-root+.MuiButton-outlined:hover {background:#eef5ff;color:var(--blue)}
+/* Both rows are measured by Verge's virtual list. */
+.base-page:has(>header .MuiButtonGroup-root>.MuiButton-root) .base-content {--tools:32px;--spacing:3px}
+.base-content [data-index]>.MuiBox-root:has(>.MuiIconButton-root:nth-of-type(6)),.base-content [data-index]>div:has(>.MuiListItemButton-root [tabindex="-1"]>.MuiListItemText-root) {padding:0 4%!important;box-sizing:border-box;height:59px!important;margin:0!important}
+.base-content [data-index]>.MuiBox-root:has(>.MuiIconButton-root:nth-of-type(6)) {display:flex;justify-content:flex-end;align-items:center;gap:var(--spacing)}
+.base-content [data-index]>.MuiBox-root:has(>.MuiIconButton-root:nth-of-type(6)):before {content:"GLOBAL";font-size:15px;letter-spacing:.25px;font-weight:500;color:var(--ink);margin-right:auto;order:-3}
+.base-content [data-index]>.MuiBox-root:has(>.MuiIconButton-root:nth-of-type(6))>div {order:-1;min-width:0;max-width:200px;margin:0 8px}
+.base-content [data-index] .MuiListItemButton-root:has([tabindex="-1"]>.MuiListItemText-root) {padding:0!important;border-radius:0!important}
+.base-content [data-index] .MuiListItemButton-root [tabindex="-1"]:has(>.MuiListItemText-root) {flex:0 1 auto;min-width:0;order:-3}
+.base-content [data-index] [tabindex="-1"]>.MuiListItemText-root {display:flex;align-items:center;gap:10px}
+.base-content [data-index] [tabindex="-1"] .MuiListItemText-primary {flex-shrink:0}
+.base-content [data-index] [tabindex="-1"] .MuiListItemText-primary>span {font-weight:500;font-size:15px}
+.base-content [data-index] [tabindex="-1"] .MuiListItemText-secondary {min-width:0;overflow:hidden}
+.base-content [data-index] [tabindex="-1"] .MuiListItemText-secondary>div {padding:0}
+.base-content [data-index] [tabindex="-1"] .MuiListItemText-secondary div>span {margin:0}
+.base-content [data-index] [tabindex="-1"] .MuiListItemText-secondary div>span>span:first-child {display:none}
+.base-content [data-index] [tabindex="-1"] .MuiListItemText-secondary div>span>span:last-child {font-size:13px;color:#697c92}
+.base-content [data-index] [tabindex="-1"]+svg {order:-2;margin:0 5px;color:#728298;font-size:19px}
+.base-content [data-index] [tabindex="-1"]:has(.MuiIconButton-root) {flex:1 0 auto;min-width:0}
+.base-content [data-index] [tabindex="-1"]>div:has(>.MuiIconButton-root:nth-of-type(6)) {gap:var(--spacing);justify-content:flex-end;margin:0}
+.base-content [data-index] [tabindex="-1"]>div:has(>.MuiChip-root) {order:-1;min-width:0!important;margin:0}
+.base-content [data-index] [tabindex="-1"] .MuiChip-root {background:#edf4ff;font-size:11px;color:var(--blue);height:18px;margin:0 6px 0 0}
+.base-content [data-index] [tabindex="-1"]>div:has(>.MuiIconButton-root:nth-of-type(6))>div {min-width:0;max-width:185px;flex:1 1 0;margin-right:5px}
+.base-page:has(>header .MuiButtonGroup-root>.MuiButton-root) .base-content [data-index] div:has(>.MuiIconButton-root:nth-of-type(6))>.MuiIconButton-root {color:#334a65;width:var(--tools);height:var(--tools);padding:0;flex:none;border-radius:7px}
+.base-page:has(>header .MuiButtonGroup-root>.MuiButton-root) .base-content [data-index] div:has(>.MuiIconButton-root:nth-of-type(6))>.MuiIconButton-root svg {font-size:19px}
+.base-page:has(>header .MuiButtonGroup-root>.MuiButton-root) .base-content [data-index] div:has(>.MuiIconButton-root:nth-of-type(6))>.MuiIconButton-root:hover {color:var(--blue);background:#edf5ff}
+.base-content [data-index] .MuiListItemButton-root:has(>.MuiBox-root[title]) {background:#f6f8fb;border-color:#edf0f5;border-radius:7px}
+.base-content [data-index] .MuiListItemButton-root.Mui-selected:has(>.MuiBox-root[title]) {background:#ebf4ff;border-color:#cce2ff;box-shadow:none}
+.base-content [data-index] .MuiListItemButton-root>.MuiBox-root[title] span.MuiBox-root {font-size:10px;color:#647389;border:0;background:#e8edf4;padding:1px 4px;line-height:13px}
+.base-content [data-index] .MuiListItemButton-root.Mui-selected>.MuiBox-root[title] span.MuiBox-root {color:#3569a2;background:#daeafe}
+.base-content [data-index] .MuiListItemButton-root>.MuiBox-root[title] span.MuiBox-root:first-child {background:none;padding-left:0;font-size:11px;color:#687b92}
+@media(max-width:680px){
+.base-page:has(>header .MuiButtonGroup-root>.MuiButton-root) .base-content {--tools:28px;--spacing:1px}
+.base-content [data-index] [tabindex="-1"] .MuiListItemText-secondary {display:none}
+.base-content [data-index] [tabindex="-1"]>div:has(>.MuiIconButton-root:nth-of-type(6))>div {max-width:100px}
+}
+/* Keep the selected node and search field aligned */
+.base-content [data-index] [tabindex="-1"] .MuiListItemText-secondary>div>span>:first-child:not(:only-child) {display:none!important}
+.base-content [data-index] [tabindex="-1"] .MuiListItemText-secondary>div>span>:last-child {font-size:13px;color:#64778f}
+.base-content [data-index] [tabindex="-1"]>div:has(>.MuiIconButton-root:nth-of-type(6)) {min-width:0}
+.base-content [data-index] [tabindex="-1"]:has(>.MuiListItemText-root) {flex-shrink:0}
+.base-content [data-index] div:has(>.MuiIconButton-root:nth-of-type(6))>div:has(input) {width:clamp(138px,calc(60vw - 302px),175px)!important;max-width:clamp(138px,calc(60vw - 302px),175px)!important;flex:0 1 auto!important;margin:0 7px 0 0!important}
+.base-page .base-content [data-index] div:has(>.MuiIconButton-root:nth-of-type(6)) .MuiTextField-root {width:100%;max-width:100%;margin:0}
+.base-page .base-content [data-index] div:has(>.MuiIconButton-root:nth-of-type(6)) input {font-size:13px;padding:6px 8px}
+.base-content [data-index]>.MuiBox-root:has(>.MuiIconButton-root:nth-of-type(6)):before {margin:0}
+.base-content [data-index]>.MuiBox-root:has(>.MuiIconButton-root:nth-of-type(6)):after {order:-2;content:var(--cv-current,"");font-size:13px;color:#64778f;margin-left:7px;margin-right:auto;white-space:nowrap}
+.base-content [data-index] .MuiListItemButton-root>.MuiBox-root[title]>div:nth-child(2)>span {font-size:10px;color:#566c85;border-color:transparent;background:#e6ecf3;border-radius:4px;line-height:13px;padding:0 4px}
+.base-content [data-index] .MuiListItemButton-root.Mui-selected>.MuiBox-root[title]>div:nth-child(2)>span {background:#d8eaff;color:#335f96}
+.base-content [data-index] .MuiListItemButton-root>.MuiBox-root[title]>div:nth-child(2)>span:first-child {background:none;padding-left:0;color:#5e7289;font-size:11px}
+@media(max-width:715px){
+.base-content [data-index] .MuiListItemButton-root:has(input) .MuiListItemText-secondary,.base-content [data-index] .MuiListItemButton-root:has(input) [tabindex="-1"]>div:has(>.MuiChip-root){display:none}
+.base-content [data-index]>.MuiBox-root:has(input):has(>.MuiIconButton-root:nth-of-type(6)):after {content:""}
+}
+@media(max-width:635px){
+.base-content [data-index] .MuiListItemButton-root:has(input) [tabindex="-1"]:has(>.MuiListItemText-root),.base-content [data-index]>.MuiBox-root:has(input):has(>.MuiIconButton-root:nth-of-type(6)):before {display:none}
+}
+.base-content [data-index] .MuiListItemButton-root:has(input) [tabindex="-1"]>div:has(>.MuiChip-root) {display:none}
+.base-content [data-index] .MuiListItemButton-root:has(input) [tabindex="-1"]>.MuiListItemText-root {min-width:137px}
+@media(max-width:715px){.base-content [data-index] .MuiListItemButton-root:has(input) [tabindex="-1"]>.MuiListItemText-root {min-width:0}}
+/* Native traffic overview */
+.layout .the-traffic>div>div[style*="height: 60px"],.layout .the-traffic [title]:nth-child(3) {display:none}
+.base-content>.MuiGrid-container:has(>.MuiGrid-root .MuiGrid-container .MuiPaper-root):not(:has([data-setting-target])) {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:92%;max-width:940px;align-items:start;gap:0 22px}
+.base-content>.MuiGrid-container:not(:has([data-setting-target]))>.MuiGrid-root {grid-column:1/-1;min-width:0}
+.base-content>.MuiGrid-container>.MuiGrid-root:has(.MuiGrid-container .MuiPaper-root) {order:-5;padding-top:0!important}
+.base-content>.MuiGrid-container>.MuiGrid-root:has([role=combobox]) {order:-4}
+.base-content>.MuiGrid-container>.MuiGrid-root:has(.MuiStack-root>.MuiPaper-root:nth-child(3)) {order:-3}
+.base-content>.MuiGrid-container>.MuiGrid-root .MuiGrid-container:has(.MuiPaper-root>.MuiGrid-root) {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.base-content>.MuiGrid-container .MuiGrid-container:has(.MuiPaper-root>.MuiGrid-root)>.MuiGrid-root {width:100%;min-width:0}
+.base-content>.MuiGrid-container .MuiGrid-container>.MuiGrid-root:has(>.MuiPaper-root:not(:has(.MuiGrid-root))) {grid-column:1/-1}
+.base-content>.MuiGrid-container .MuiGrid-container .MuiPaper-root {border-radius:8px!important;box-shadow:none;border:1px solid #e6ecf3!important}
+.base-content>.MuiGrid-container .MuiGrid-container .MuiPaper-root:has(>.MuiGrid-root) {padding:6px 8px;background:#f8fafd;gap:8px}
+.base-content>.MuiGrid-container .MuiGrid-container .MuiPaper-root>.MuiGrid-root:first-child {width:28px;height:28px;flex-shrink:0;margin:0}
+.base-content>.MuiGrid-container .MuiGrid-container .MuiTypography-caption {color:#5e7087;font-size:12px}
+.base-content>.MuiGrid-container .MuiGrid-container .MuiTypography-body1 {font-weight:600;color:#172e49;font-size:16px;font-variant-numeric:tabular-nums}
+.base-content>.MuiGrid-container:not(:has([data-setting-target]))>.MuiGrid-root>.MuiBox-root>div:first-child .MuiTypography-h6 {font-size:15px;font-weight:600}
+@media(min-width:910px){
+.base-content>.MuiGrid-container:has(.MuiGrid-container .MuiPaper-root):not(:has([data-setting-target]))>.MuiGrid-root:not(:has(.MuiGrid-container,.MuiStack-root,[role=combobox])) {grid-column:auto}
+}
+@media(max-width:670px){
+.base-content>.MuiGrid-container>.MuiGrid-root .MuiGrid-container:has(.MuiPaper-root>.MuiGrid-root) {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.base-content>.MuiGrid-container>.MuiGrid-root .MuiGrid-container:has(.MuiPaper-root>.MuiGrid-root)>.MuiGrid-root:first-child {grid-column:1/-1!important;width:100%!important}
+.base-content .MuiGrid-container>.MuiGrid-root:has(canvas) {grid-column:1/-1!important}
+.base-content .MuiGrid-container .MuiPaper-root:has(canvas) {height:146px;background:#fafcff}
+.base-content>.MuiGrid-container>.MuiGrid-root:has(.MuiStack-root>.MuiStack-root) .MuiStack-root>.MuiStack-root {min-height:29px}

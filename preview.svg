@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 490" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="920" height="490" fill="#e7eef8" rx="18"/>
+<rect x="14" y="14" width="892" height="462" fill="white" rx="12"/>
+<rect x="15" y="15" width="158" height="460" fill="#f5f8fc" rx="11"/>
+<text x="41" y="48" fill="#dc7636" font-size="14" font-weight="400">↑    12.8   KB/s</text>
+<text x="41" y="75" fill="#007aff" font-size="14" font-weight="400">↓    86.2   KB/s</text>
+<rect x="16" y="141" width="157" height="42" fill="white" rx="0"/>
+<text x="56" y="125" fill="#637893" font-size="16" font-weight="400">⚙   设置</text>
+<text x="56" y="167" fill="#007aff" font-size="16" font-weight="400">◉   代理</text>
+<text x="56" y="209" fill="#637893" font-size="16" font-weight="400">▣   订阅</text>
+<text x="56" y="251" fill="#637893" font-size="16" font-weight="400">⌂   首页</text>
+<text x="56" y="293" fill="#637893" font-size="16" font-weight="400">◎   连接</text>
+<text x="56" y="335" fill="#637893" font-size="16" font-weight="400">☷   规则</text>
+<text x="56" y="377" fill="#637893" font-size="16" font-weight="400">≡   日志</text>
+<text x="56" y="419" fill="#637893" font-size="16" font-weight="400">◇   测试</text>
+<text x="44" y="453" fill="#27364a" font-size="16" font-weight="600">Clash Verge</text>
+<text x="203" y="63" fill="#1d293b" font-size="20" font-weight="600">代理组</text>
+<rect x="372" y="33" width="312" height="44" fill="#edf2f9" rx="10"/>
+<rect x="477" y="36" width="102" height="38" fill="#007aff" rx="8"/>
+<text x="407" y="61" fill="#637893" font-size="16" font-weight="400">全局</text>
+<text x="511" y="61" fill="white" font-size="16" font-weight="400">规则</text>
+<text x="615" y="61" fill="#637893" font-size="16" font-weight="400">直连</text>
+<text x="798" y="61" fill="#637893" font-size="14" font-weight="400">链式代理</text>
+<rect x="173" y="94" width="733" height="1" fill="#e4eaf2" rx="0"/>
+<text x="205" y="136" fill="#20344c" font-size="18" font-weight="400">节点选择</text>
+<text x="205" y="161" fill="#637893" font-size="13" font-weight="400">Selector    Tokyo 01</text>
+<text x="677" y="146" fill="#637893" font-size="16" font-weight="400">◎    ◴    ☰    ◉    ⌕      2    ⌃</text>
+<rect x="204" y="184" width="330" height="74" fill="#eaf4ff" rx="9"/>
+<text x="220" y="213" fill="#007aff" font-size="16" font-weight="400">Tokyo 01</text>
+<text x="220" y="240" fill="#637893" font-size="13" font-weight="400">VLESS    UDP</text>
+<text x="465" y="228" fill="#298469" font-size="14" font-weight="400">52 ms</text>
+<rect x="549" y="184" width="330" height="74" fill="#f5f7fa" rx="9"/>
+<text x="565" y="213" fill="#22354b" font-size="16" font-weight="400">Singapore 02</text>
+<text x="565" y="240" fill="#637893" font-size="13" font-weight="400">Hysteria2    UDP</text>
+<text x="810" y="228" fill="#298469" font-size="14" font-weight="400">76 ms</text>
+<text x="205" y="303" fill="#20344c" font-size="18" font-weight="400">开发工具</text>
+<text x="205" y="328" fill="#637893" font-size="13" font-weight="400">Selector    Singapore 02</text>
+<text x="677" y="313" fill="#637893" font-size="16" font-weight="400">◎    ◴    ☰    ◉    ⌕      2    ⌃</text>
+<rect x="204" y="351" width="330" height="74" fill="#f5f7fa" rx="9"/>
+<text x="220" y="380" fill="#22354b" font-size="16" font-weight="400">Tokyo 01</text>
+<text x="220" y="407" fill="#637893" font-size="13" font-weight="400">VLESS    UDP</text>
+<text x="465" y="395" fill="#298469" font-size="14" font-weight="400">52 ms</text>
+<rect x="549" y="351" width="330" height="74" fill="#eaf4ff" rx="9"/>
+<text x="565" y="380" fill="#007aff" font-size="16" font-weight="400">Singapore 02</text>
+<text x="565" y="407" fill="#637893" font-size="13" font-weight="400">Hysteria2    UDP</text>
+<text x="810" y="395" fill="#298469" font-size="14" font-weight="400">76 ms</text>
+<text x="715" y="451" fill="#637893" font-size="13" font-weight="400">示意图  /  示例节点</text>
+</svg>

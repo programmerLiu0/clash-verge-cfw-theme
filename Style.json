@@ -1,0 +1,46 @@
+{
+  "theme_setting": {
+    "primary_color": "#007AFF",
+    "secondary_color": null,
+    "primary_text": null,
+    "secondary_text": null,
+    "info_color": null,
+    "error_color": null,
+    "warning_color": null,
+    "success_color": null,
+    "font_family": null
+  },
+  "theme_mode": "light",
+  "start_page": "/settings",
+  "traffic_graph": true,
+  "enable_memory_usage": true,
+  "enable_group_icon": true,
+  "menu_icon": "monochrome",
+  "menu_order": [
+    "/settings",
+    "/proxies",
+    "/profile",
+    "/",
+    "/connections",
+    "/rules",
+    "/logs",
+    "/unlock"
+  ],
+  "collapse_navbar": false,
+  "proxy_layout_column": 2,
+  "home_cards": {
+    "clashinfo": true,
+    "info": false,
+    "ip": false,
+    "mode": true,
+    "network": true,
+    "profile": false,
+    "proxy": true,
+    "systeminfo": true,
+    "test": false,
+    "traffic": true
+  },
+  "enable_hover_jump_navigator": true,
+  "hover_jump_navigator_delay": 280,
+  "tun_tray_icon": true
+}
