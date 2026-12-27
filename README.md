@@ -4,21 +4,18 @@
 
 [下载主题包](https://github.com/programmerLiu0/clash-verge-cfw-theme/releases/latest/download/VergeStyle-Windows.zip) · [仅查看 CSS](Verge.css) · [安装脚本源码](Install.ps1)
 
-## 界面实拍
+<p align="center">
+  <a href="settings.jpg"><img src="settings.jpg" width="680" alt="Clash Verge Rev 2.6.0 实机截图，左侧为导航，右侧为常用设置"></a>
+</p>
 
-以下截图来自 Windows 版 Clash Verge Rev 2.6.0。节点名称在截图时替换为示例名，实际节点、分组和延迟由你的配置决定。
+<details>
+<summary>查看代理页实机截图 · 双列节点与右侧工具栏</summary>
 
-### 代理
+全局、规则和直连模式可在顶部切换。截图中的节点名已替换为示例名，节点数量和分组取决于你的配置。
 
-全局、规则、直连在顶部切换。节点按双列排列，右侧可测速、排序和搜索。
+![全局模式下的节点选择和右侧工具栏](proxy.jpg)
 
-![全局模式下的双列节点和右侧工具栏](proxy.jpg)
-
-### 设置
-
-启动后直接进入设置。虚拟网卡、系统代理和开机启动都在第一屏。
-
-![设置页的系统开关与左侧导航](settings.jpg)
+</details>
 
 ## 选择安装方式
 
